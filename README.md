@@ -118,11 +118,6 @@ NLP-powered campus placement guidance chatbot trained on domain-specific career 
 - **Tech Stack:** Python, PyTorch, NLTK
 - **Features:** Feed-Forward Neural Network, tokenization, stemming, Bag-of-Words pipeline
 
-### 🎓 Online Learning Management System & Social Media Analytics Dashboard
-Full-stack enterprise web platforms built during my Full Stack Developer internship at Uptricks Services.
-- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Facebook Graph & Twitter APIs
-- **Features:** 10+ REST APIs, JWT role-based access control, video streaming, unified multi-platform social metrics
-
 ---
 
 ## 📈 Activity Graph
