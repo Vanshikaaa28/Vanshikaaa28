@@ -61,9 +61,9 @@
 
 <div align="center">
   
-![Vanshika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vanshikaaa28&show_icons=true&theme=radical&hide_border=true&count_private=true)
+![Vanshika's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Vanshikaaa28&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vanshikaaa28&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Vanshikaaa28&layout=compact&theme=radical&hide_border=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Vanshikaaa28&theme=radical&hide_border=true)
 
@@ -75,7 +75,7 @@
 
 <div align="center">
   
-![Trophy](https://github-profile-trophy.vercel.app/?username=Vanshikaaa28&theme=radical&no-frame=true&no-bg=false&margin-w=4&column=7)
+![Trophy](https://trophy-github-profile.vercel.app/?username=Vanshikaaa28&theme=radical&no-frame=true&no-bg=false&margin-w=4&column=7)
 
 </div>
 
