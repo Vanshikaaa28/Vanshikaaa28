@@ -57,23 +57,11 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Streak & Activity
 
 <div align="center">
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Vanshikaaa28&theme=radical&hide_border=true)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Vanshikaaa28&color=brightgreen&style=for-the-badge)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  
-![Trophy](https://trophy-github-profile.vercel.app/?username=Vanshikaaa28&theme=radical&no-frame=true&no-bg=false&margin-w=4&column=7)
 
 </div>
 
@@ -116,15 +104,10 @@ NLP-powered campus placement guidance chatbot trained on domain-specific career 
 - **Tech Stack:** Python, PyTorch, NLTK
 - **Features:** Feed-Forward Neural Network, tokenization, stemming, Bag-of-Words pipeline
 
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Vanshika's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vanshikaaa28&theme=react-dark&hide_border=true)](https://github.com/Vanshikaaa28/github-readme-activity-graph)
-
-</div>
+### 🎓 Online Learning Management System & Social Media Analytics Dashboard
+Full-stack enterprise web platforms built during my Full Stack Developer internship at Uptricks Services.
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Facebook Graph & Twitter APIs
+- **Features:** 10+ REST APIs, JWT role-based access control, video streaming, unified multi-platform social metrics
 
 ---
 
@@ -135,7 +118,6 @@ NLP-powered campus placement guidance chatbot trained on domain-specific career 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanshikaaa/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vanshikaaa28)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanshikajais28@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://Vanshikaaa28.github.io)
 
 </div>
 
