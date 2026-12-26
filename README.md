@@ -74,7 +74,7 @@ Full-stack uptime and web performance monitoring platform with automated alertin
 - **Tech Stack:** MongoDB, Express.js, React.js, Node.js, GitHub Actions
 - **Features:** JWT authentication, Lighthouse performance audits, Nodemailer alerts, Winston logging
 
-### 🩺 [MedPredict: Maternal Healthcare](https://github.com/Vanshikaaa28)
+### 🩺 [MedPredict: Maternal Healthcare](https://github.com/Vanshikaaa28/MedPredict)
 AI-driven maternal healthcare risk prediction and clinical decision-support platform.
 - **Tech Stack:** Python, Machine Learning, React.js, Node.js
 - **Features:** Predictive health risk modeling, modular clinical workflows, interactive dashboard
